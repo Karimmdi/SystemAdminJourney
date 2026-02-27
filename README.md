@@ -123,4 +123,34 @@ This command history reflects real curiosity and hands‑on exploration — exac
 
 ---
 
+Some command to find your system specs
+# This command will show you the information about your CPU
+´Note that lscpu alone shows broad info for your cpu, but command below shows cpu model
+, cores etc..
+- lscpu | grep -E "^(CPU\(s\)|Model name)"
+
+CPU(s):                                  2
+Model name:                              AMD Ryzen 9 7950X3D 16-Core Processor
+
+# This command shows the amount of RAM and usage
+-  free -h
+               total        used        free      shared  buff/cache   available
+Mem:           3.8Gi       501Mi       3.2Gi       1.5Mi       306Mi       3.3Gi
+Swap:          3.8Gi
+
+# This command shows your disk space
+- lsblk
+NAME                      MAJ:MIN RM   SIZE RO TYPE MOUNTPOINTS
+loop0                       7:0    0  63.8M  1 loop /snap/core20/2717
+loop1                       7:1    0  48.1M  1 loop /snap/snapd/25935
+loop2                       7:2    0 336.1M  1 loop /snap/code/226
+sda                         8:0    0   200G  0 disk
+├─sda1                      8:1    0     1M  0 part
+├─sda2                      8:2    0     2G  0 part /boot
+└─sda3                      8:3    0   198G  0 part
+  └─ubuntu--vg-ubuntu--lv 252:0    0    99G  0 lvm  /
+sr0                        11:0    1   3.2G  0 rom
+
+
+
 *Generated from my shell history as part of Week 2 in my Network/System Administrator learning plan.*
